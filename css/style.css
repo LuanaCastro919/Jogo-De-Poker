@@ -1,0 +1,35 @@
+/* Tema: mesa de poker (feltro verde) */
+body { margin: 0; font-family: Arial, sans-serif; background: #0b3d20; color: #fff; text-align: center; }
+header { background: #062313; padding: 10px; border-bottom: 4px solid gold; }
+main { display: flex; flex-direction: column; gap: 12px; padding: 12px; max-width: 900px; margin: auto; }
+section { background: #146b3a; border: 3px solid #5a3a1a; border-radius: 16px; padding: 12px; }
+
+button { background: gold; color: #222; border: none; border-radius: 8px; padding: 10px 14px; font-size: 1rem; cursor: pointer; margin: 4px; }
+button:hover { background: #ffe066; }
+
+#mechanics { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+.mecanica { flex: 1 1 200px; background: #0f5a30; border-radius: 12px; padding: 10px; }
+
+/* Barra de volume */
+#barra { background: #062313; height: 24px; border-radius: 12px; overflow: hidden; }
+#barraCheia { background: gold; height: 100%; width: 5%; transition: width 0.3s; }
+
+/* Fichas */
+.ficha { width: 60px; height: 60px; border-radius: 50%; border: 5px dashed #fff; color: #fff; font-weight: bold; font-size: 1.1rem; }
+.ficha[data-valor="1"]  { background: #999; }
+.ficha[data-valor="5"]  { background: #c0392b; }
+.ficha[data-valor="10"] { background: #2471a3; }
+.ficha[data-valor="25"] { background: #1e8449; }
+
+/* Estados visuais: bloqueado / liberado / selecionado */
+.bloqueado { color: #ff9a9a; }
+.liberado  { color: #9aff9a; }
+.selecionada { outline: 4px solid #fff; }
+
+/* Botão ALL-IN: a barra enche em 2s enquanto segura */
+#btnAllin { position: relative; overflow: hidden; width: 180px; }
+.barra-allin { position: absolute; left: 0; bottom: 0; height: 6px; width: 0; background: red; transition: width 2s linear; }
+#btnAllin.segurando .barra-allin { width: 100%; }
+
+#listaHistorico { list-style: none; padding: 0; }
+#mensagem { font-weight: bold; }
