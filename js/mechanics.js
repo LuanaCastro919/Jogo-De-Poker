@@ -1,8 +1,5 @@
-// MECÂNICAS: o volume só muda quando as 4 se juntam.
-
-// ---------- M1 MOUSE: fichas montam o pote (só em ordem crescente) ----------
 const valoresFichas = [1, 5, 10, 25];
-let ultimaFicha = 0;     // guarda a última ficha clicada
+let ultimaFicha = 0;
 
 function criarFichas() {
   const area = document.getElementById("fichas");
@@ -32,11 +29,6 @@ function limparPote() {
   ultimaFicha = 0;
   atualizarInterface();
 }
-
-// ---------- M2 TECLADO: a senha GIRA a cada jogada ----------
-// Rodada 1: A K Q J | Rodada 2: K Q J A | Rodada 3: Q J A K | Rodada 4: J A K Q | depois repete
-// Rodadas PARES (2 e 4) só aceitam as teclas com SHIFT apertado.
-// Errar qualquer tecla da senha ZERA o pote.
 const senhas = [
   ["a", "k", "q", "j"],
   ["k", "q", "j", "a"],
@@ -51,7 +43,7 @@ function senhaDaRodada() {
 }
 
 function rodadaPar() {
-  return senhaAtual % 2 === 1;     // índice 1 e 3 = rodadas 2 e 4
+  return senhaAtual % 2 === 1;    
 }
 
 document.onkeydown = function (evento) {
