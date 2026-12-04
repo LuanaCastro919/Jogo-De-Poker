@@ -107,7 +107,7 @@ function soltar() {
   if (tempo >= 2000 && tempo <= 2500) {
     confirmarAllin();
   } else {
-    mostrarMensagem("Você segurou " + (tempo / 1000).toFixed(1) + " s. A janela certa é entre 2 e 3 segundos.");
+    mostrarMensagem("Você segurou " + (tempo / 1000).toFixed(1) + " s. A janela certa é entre 2 e 2,5 segundos.");
   }
 }
 
