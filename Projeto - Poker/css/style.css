@@ -1,4 +1,4 @@
-/* Tema: mesa de poker (filtro verde) */
+/* Tema: mesa de poker (feltro verde) */
 body { margin: 0; font-family: Arial, sans-serif; background: #0b3d20; color: #fff; text-align: center; }
 header { background: #062313; padding: 10px; border-bottom: 4px solid gold; }
 main { display: flex; flex-direction: column; gap: 12px; padding: 12px; max-width: 900px; margin: auto; }
@@ -12,7 +12,7 @@ button:hover { background: #ffe066; }
 
 /* Barra de volume */
 #barra { background: #062313; height: 24px; border-radius: 12px; overflow: hidden; }
-#barraCheia { background: gold; height: 100%; width: 30%; transition: width 0.3s; }
+#barraCheia { background: gold; height: 100%; width: 5%; transition: width 0.3s; }
 
 /* Fichas */
 .ficha { width: 60px; height: 60px; border-radius: 50%; border: 5px dashed #fff; color: #fff; font-weight: bold; font-size: 1.1rem; }
